@@ -132,3 +132,5 @@ Click on "Submit" button to get an equivalent circuit diagram of transformer.
 # STEP 11: 
 Click on "Print" button to print the webpage.
 # RESULT
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/79485217-940b-4909-b038-5dc6388ac07f" />
+
